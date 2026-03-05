@@ -1,0 +1,49 @@
+name: project_akhir1
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  calendar_appbar: ^0.0.6
+  intl: ^0.17.0
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.15
+  path_provider: ^2.1.2
+  path: ^1.8.1
+  firebase_core: ^3.13.1
+  firebase_auth: ^5.5.4
+  google_sign_in: ^6.2.2
+  cloud_firestore: ^5.6.8
+  flutter_staggered_grid_view: ^0.7.0
+  fl_chart: ^0.68.0
+  # flutter_launcher_icons dipindah ke dev_dependencies
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.26.1
+  build_runner: ^2.4.15
+  flutter_launcher_icons: ^0.13.1 # Sebaiknya di sini
+
+flutter:
+  uses-material-design: true
+
+  # Langkah 1: Daftarkan folder assets kamu di sini
+  assets:
+    - assets/
+
+# Langkah 2: Tambahkan konfigurasi ini di paling bawah
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logoMP.png" # Pastikan nama file sesuai

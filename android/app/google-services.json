@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "470525945257",
+    "firebase_url": "https://project-akhir-22dbc-default-rtdb.firebaseio.com",
+    "project_id": "project-akhir-22dbc",
+    "storage_bucket": "project-akhir-22dbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:470525945257:android:a85fd8878ce56cf8cc90b8",
+        "android_client_info": {
+          "package_name": "com.example.project_akhir1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQVgyeyfcFwvI3JGwmj0uXQhzvd1zkwyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
